@@ -1,16 +1,16 @@
 # closedloop
-Scripts for closed-loop stimulation based on real-time prediction
-of impending lapses in attention shifting. Published at https://doi.org/10.1038/s41593-026-02294-0
 
-Usage: Once you have installed required dependencies, the closed-loop
-stimulation GUI is launched through the terminal with python GMICLES.py
+Scripts for closed-loop stimulation based on real-time prediction of behaviour from EEG data.
 
-This will launch the GUI. A participant-specific JSON file is then selected
-from the dropbown box to select the relevant machine learning classifiers
-used for real-time prediction.
+This repository provides code for running a closed-loop stimulation GUI that uses participant-specific machine learning classifiers to make real-time behavioural predictions during task performance.
 
-The program runs in real-time while EEG data are streamed and is written to 
-follow precise timing during an attentional flexiblity task (Oh et al., Brain
-and Cognition, 2014) running in Presentation Software. However, the code 
-can be modified to work with other tasks and software if the core concept 
-for closed-loop brain stimulation remains the same.
+## Overview
+
+The program is designed to run in real time while EEG data are streamed. It follows precise timing constraints during behavioural tasks and is largely task-agnostic, so it can be adapted to work with other experimental platforms or task structures.
+
+## Usage
+
+After installing the required dependencies, launch the closed-loop stimulation GUI from the terminal:
+
+```bash
+python GMICLES.py
