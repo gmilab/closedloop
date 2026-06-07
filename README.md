@@ -1,4 +1,4 @@
-# closedloop
+# Closed Loop Electrical Stimulation
 
 Scripts for closed-loop stimulation based on real-time prediction of behaviour from EEG data.
 
